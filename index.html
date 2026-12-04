@@ -158,18 +158,17 @@ tfoot td{font-weight:700;background:var(--card2);border-bottom:0}
 
   <main id="p-pq" class="hidden">
     <div id="pqch" class="flex gap-2 flex-wrap mb-4"></div>
-    <div id="pqk" class="grid grid-cols-2 lg:grid-cols-6 gap-3 mb-3"></div>
-    <div id="pqk2" class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4"></div>
-    <div class="card p-4 mb-4"><h2 class="font-bold mb-1">Aptek üzrə plan icrası</h2><p class="text-xs mb-2" style="color:var(--mut)">Plan qutu ilə verilib; məbləğ məhsulun orta qiyməti ilə hesablanıb. Sətrə klik: aşağıda həmin aptekin məhsulları. «Aptek ›» düyməsi: aptekin bütün qrup planları.</p><div class="sx"><table><thead><tr><th style="cursor:default">Aptek</th><th style="cursor:default">İcra %</th><th style="cursor:default">Plan (qutu)</th><th style="cursor:default">Satış (qutu)</th><th style="cursor:default" title="Hər məhsul üzrə çatışmayan qutuların cəmi">Qalan (qutu)</th><th style="cursor:default" title="Planı keçən satış (məhsul üzrə) cəmi">Artıq</th><th style="cursor:default">Plan ₼</th><th style="cursor:default">Satış ₼</th><th style="cursor:default" title="Çatışmayan qutular x orta qiymət">Qalan ₼</th><th style="cursor:default" title="Planı tam tamamlanmış məhsul sayı">Tam icra</th><th></th></tr></thead><tbody id="pqat"></tbody><tfoot id="pqaf"></tfoot></table></div></div>
-    <div class="card p-4 mb-4"><h2 class="font-bold mb-1" id="pqpt">Məhsullar</h2><p class="text-xs mb-2" style="color:var(--mut)" id="pqph"></p><div class="sx"><table><thead><tr><th style="cursor:default">Məhsul</th><th style="cursor:default">İcra %</th><th style="cursor:default">Plan</th><th style="cursor:default">Satış</th><th style="cursor:default">Qalan</th><th style="cursor:default">Artıq</th><th style="cursor:default">Qalan ₼</th><th style="cursor:default">Gedişat</th></tr></thead><tbody id="pqpb"></tbody></table></div></div>
-    <div class="card p-4"><h2 class="font-bold mb-1">Məhsul x aptek: icra % (qutu)</h2><p class="text-xs mb-2" style="color:var(--mut)">Yaşıl = plan tamamlanıb. Satış / plan rəqəmləri xananın üzərinə gələndə görünür.</p><div class="sx"><table><thead id="pqmh"></thead><tbody id="pqmb"></tbody></table></div></div>
+    <div id="pqk" class="grid grid-cols-2 lg:grid-cols-6 gap-3 mb-4"></div>
+    <div class="card p-4 mb-4"><h2 class="font-bold mb-1">Aptek üzrə hədəf və icra</h2><p class="text-xs mb-2" style="color:var(--mut)">Hədəf qutu ilə verilib. Sətrə klik: aşağıda həmin aptekin məhsulları və «Aptek pəncərəsi» düyməsi.</p><div class="sx"><table><thead id="pqah"></thead><tbody id="pqat"></tbody><tfoot id="pqaf"></tfoot></table></div></div>
+    <div class="card p-4 mb-4"><div class="flex justify-between items-center gap-2 mb-1"><h2 class="font-bold" id="pqpt">Məhsullar</h2><button class="tab" id="pqpm" style="background:var(--card2);display:none">Aptek pəncərəsi ›</button></div><p class="text-xs mb-2" style="color:var(--mut)" id="pqph"></p><div class="sx"><table><thead id="pqph2"></thead><tbody id="pqpb"></tbody></table></div></div>
+    <div class="card p-4"><h2 class="font-bold mb-1">Məhsul x aptek: icra olunan %</h2><p class="text-xs mb-2" style="color:var(--mut)">Yaşıl = hədəf tamamlanıb. Satış / hədəf rəqəmləri xananın üzərinə gələndə görünür.</p><div class="sx"><table><thead id="pqmh"></thead><tbody id="pqmb"></tbody></table></div></div>
   </main>
 
   <main id="p-gpl" class="hidden">
     <div id="gpch" class="flex gap-2 flex-wrap mb-4"></div>
     <div id="gpk" class="grid grid-cols-2 lg:grid-cols-5 gap-3 mb-4"></div>
     <div class="grid lg:grid-cols-5 gap-4 mb-4">
-      <div class="card p-4 lg:col-span-3"><h2 class="font-bold mb-1">Aptek üzrə qrup planı</h2><p class="text-xs mb-2" style="color:var(--mut)">Plan aylıqdır, seçilən tarix aralığına mütənasib hesablanır. Detal üçün aptekə klik edin.</p><div class="sx"><table><thead><tr><th style="cursor:default">Aptek</th><th style="cursor:default">Plan</th><th style="cursor:default">Fakt</th><th style="cursor:default">İcra %</th><th style="cursor:default">Qalan ₼</th><th style="cursor:default">Qalan %</th><th style="cursor:default">Gedişat</th></tr></thead><tbody id="gpt"></tbody><tfoot id="gpf"></tfoot></table></div></div>
+      <div class="card p-4 lg:col-span-3"><h2 class="font-bold mb-1">Aptek üzrə qrup planı</h2><p class="text-xs mb-2" style="color:var(--mut)">Plan aylıqdır, seçilən tarix aralığına mütənasib hesablanır. Detal üçün aptekə klik edin.</p><div class="sx"><table><thead><tr><th style="cursor:default">Aptek</th><th style="cursor:default">Hədəf (₼)</th><th style="cursor:default">Satış (₼)</th><th style="cursor:default">İcra olunan %</th><th style="cursor:default">Qalan (₼)</th><th style="cursor:default">Qalan %</th><th style="cursor:default">Gedişat</th></tr></thead><tbody id="gpt"></tbody><tfoot id="gpf"></tfoot></table></div></div>
       <div class="card p-4 lg:col-span-2"><h2 class="font-bold mb-1">İcra %</h2><div id="c-gp"></div></div>
     </div>
     <div class="card p-4"><h2 class="font-bold mb-1">Bütün qruplar: aptek üzrə icra %</h2><div class="sx"><table><thead id="gmh"></thead><tbody id="gmb"></tbody></table></div></div>
@@ -181,6 +180,7 @@ tfoot td{font-weight:700;background:var(--card2);border-bottom:0}
       <div id="gch" class="flex gap-2 flex-wrap mb-4"></div>
       <div id="gk" class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-4"></div>
       <div id="gpcard" class="card p-4 mb-4" style="display:none"><div class="flex justify-between items-center gap-2 mb-1"><h2 class="font-bold" id="gpt2">Plan icrası</h2><button class="tab" id="gpgo" style="background:var(--card2)">Ətraflı ›</button></div><p class="text-xs mb-2" style="color:var(--mut)" id="gpn"></p><div class="sx"><table><thead id="gph2"></thead><tbody id="gpb2"></tbody><tfoot id="gpf2"></tfoot></table></div></div>
+      <div id="gpd" class="card p-4 mb-4" style="display:none"><div class="flex justify-between items-center gap-2 mb-2"><h2 class="font-bold" id="gpdt">Məhsullar</h2><button class="tab" id="gpdm" style="background:var(--card2)">Aptek pəncərəsi ›</button></div><div class="sx"><table><thead id="gpdh"></thead><tbody id="gpdb"></tbody></table></div></div>
       <div class="grid lg:grid-cols-2 gap-4 mb-4">
         <div class="card p-4"><h2 class="font-bold mb-1">Aptek üzrə (Top 10)</h2><div id="c-ga"></div></div>
         <div class="card p-4"><h2 class="font-bold mb-1">İşçi üzrə (Top 10)</h2><div id="c-ge"></div></div>
@@ -307,68 +307,78 @@ function buildDims(){
   const vis=(x,ok)=>{$('.tab[data-t='+x+']').style.display=ok?'':'none'};
   vis('kv',Object.keys(D.quota.a).length+Object.keys(D.quota.e).length>0);vis('grp',D.groups.length>0);vis('gpl',Object.keys(D.gplan).length>0);vis('pq',Object.keys(D.pq).length>0);vis('bon',D.bonus.length>0);
 }
-let pqg=0,pqa=-1;
-function priceOf(p){ // məhsulun orta vahid qiyməti (qutu planını manata çevirmək üçün)
-  if(!D._pp){const sa=new Float64Array(D.prods.length),sq=new Float64Array(D.prods.length);for(const r of D.rows){sa[r[3]]+=r[5];sq[r[3]]+=r[4]}D._pp=Array.from(sa,(v,i)=>sq[i]?v/sq[i]:0)}
-  return D._pp[p]}
-function pqCalc(R,a,b,only){ // məhsul x aptek planı (qutu), seçilən günlərə mütənasib; only = yalnız bu aptek
+let pqg=0,pqa=-1,gda=-1,gdaG=-1;
+function pqCalc(R,a,b,only){ // məhsul x aptek hədəfi (qutu), seçilən günlərə mütənasib; only = yalnız bu aptek
   const tf=tgtFactor(a,b),ok=only!=null?(i=>i===only):(i=>(F.apt<0||i===F.apt)&&(F.ray===''||D.apts[i].r===F.ray));
   return Object.keys(D.pq).map(g=>{
     const P=D.pq[g],fq=new Map(),fa=new Map();
     for(const r of R){const pr=P[r[3]];if(pr&&pr[r[1]]!=null){const k=r[3]*1000+r[1];fq.set(k,(fq.get(k)||0)+r[4]);fa.set(k,(fa.get(k)||0)+r[5])}}
     const pairs=[];
-    for(const p in P)for(const ap in P[p]){const pi=+p,ai=+ap;if(!ok(ai))continue;const q=P[p][ap]*tf,s=fq.get(pi*1000+ai)||0,pz=priceOf(pi);pairs.push({p:pi,a:ai,q,s,pm:q*pz,sm:fa.get(pi*1000+ai)||0,lm:Math.max(q-s,0)*pz})}
+    for(const p in P)for(const ap in P[p]){const pi=+p,ai=+ap;if(!ok(ai))continue;pairs.push({p:pi,a:ai,q:P[p][ap]*tf,s:fq.get(pi*1000+ai)||0,m:fa.get(pi*1000+ai)||0})}
     return{g,pairs}})}
-function pqByApt(pairs,keyf){const m=new Map();for(const x of pairs){const k=keyf(x),y=m.get(k)||{k,q:0,s:0,n:0,d:0,l:0,e:0,pm:0,sm:0,lm:0};y.q+=x.q;y.s+=x.s;y.n++;y.l+=Math.max(x.q-x.s,0);y.e+=Math.max(x.s-x.q,0);y.pm+=x.pm;y.sm+=x.sm;y.lm+=x.lm;if(x.s>=x.q)y.d++;m.set(k,y)}return[...m.values()]}
-const pcOf=y=>y.q?y.s/y.q*100:0,pillOf=y=>`<span class="pill" style="background:${col(pcOf(y))}22;color:${col(pcOf(y))}">${pcOf(y).toFixed(1)}%</span>`;
+function pqByApt(pairs,keyf){const m=new Map();for(const x of pairs){const k=keyf(x),y=m.get(k)||{k,q:0,s:0,m:0,n:0,d:0};y.q+=x.q;y.s+=x.s;y.m+=x.m;y.n++;if(x.s>=x.q)y.d++;m.set(k,y)}return[...m.values()]}
+const pcOf=y=>y.q?y.s/y.q*100:0,neg=(v,t)=>v<0?`<span style="color:var(--gr)">${t}</span>`:t;
+const pillOf=y=>y.q?`<span class="pill" style="background:${col(pcOf(y))}22;color:${col(pcOf(y))}">${pcOf(y).toFixed(1)}%</span>`:'–';
+// Excel cədvəlindəki forma: Hədəf | Qalan | Satış | Məbləğ | İcra olunan % | Qalan %
+const PH={q:['Hədəf (qutu)','Satış (qutu)','Məbləğ (₼)','İcra olunan %','Qalan %'],m:['Hədəf (₼)','Satış (₼)','İcra olunan %','Qalan %'],s:['Satış (qutu)','Məbləğ (₼)']};
+const PT={'Qalan %':'100% − İcra olunan %. Mənfi = hədəf aşılıb','İcra olunan %':'Satış / Hədəf','Məbləğ (₼)':'Satışın məbləği'};
+const pHead=(first,m)=>'<tr><th style="cursor:default">'+first+'</th>'+PH[m].map(x=>`<th style="cursor:default"${PT[x]?` title="${PT[x]}"`:''}>${x}</th>`).join('')+'</tr>';
+function pCells(y,m){const rq=y.q-y.s,rp=y.q?100-pcOf(y):0;
+  if(m==='q')return `<td>${f1(y.q)}</td><td>${f1(y.s)}</td><td>${f1(y.m)}</td><td>${pillOf(y)}</td><td>${y.q?neg(rp,rp.toFixed(1)+'%'):'–'}</td>`;
+  if(m==='m')return `<td>${f1(y.q)}</td><td>${f1(y.s)}</td><td>${pillOf(y)}</td><td>${y.q?neg(rp,rp.toFixed(1)+'%'):'–'}</td>`;
+  return `<td>${f1(y.s)}</td><td>${f1(y.m)}</td>`}
+const pRow=(label,y,m,attrs,on)=>`<tr class="ck${on?' on':''}" ${attrs||''}><td><b>${label}</b></td>${pCells(y,m)}</tr>`;
+function planRows(R,a,b,gname,only){ // qrup üçün plan: qutu (məhsul x aptek) > manatla Plan vərəqi > yalnız satış
+  const pq=pqCalc(R,a,b,only).find(x=>x.g===gname);
+  if(pq)return{mode:'q',pairs:pq.pairs,rows:pqByApt(pq.pairs,z=>z.a)};
+  const gp=gplanData(R,a,b,only).find(x=>x.g===gname);
+  if(gp)return{mode:'m',rows:gp.rows.map(x=>({k:x.k,q:x.q,s:x.s,m:x.s,n:1,d:x.s>=x.q?1:0}))};
+  const gi=D.groups.indexOf(gname);if(gi<0)return null;
+  const ok=only!=null?(i=>i===only):(i=>(F.apt<0||i===F.apt)&&(F.ray===''||D.apts[i].r===F.ray)),mp=new Map();
+  for(const r of R){if(((r[6]>>gi)&1)&&ok(r[1])){const k=r[3]*1000+r[1],y=mp.get(k)||{p:r[3],a:r[1],q:0,s:0,m:0};y.s+=r[4];y.m+=r[5];mp.set(k,y)}}
+  const pairs=[...mp.values()];return{mode:'s',pairs,rows:pqByApt(pairs,z=>z.a)}}
+function planParts(pr,sel){ // aptek cədvəli + (seçilmiş aptek və ya hamısı üçün) məhsul cədvəli
+  const m=pr.mode,srt=m==='s'?((x,y)=>y.s-x.s):((x,y)=>pcOf(y)-pcOf(x)),tot=pr.rows.reduce((o,y)=>{o.q+=y.q;o.s+=y.s;o.m+=y.m;o.n+=y.n;o.d+=y.d;return o},{q:0,s:0,m:0,n:0,d:0});
+  const out={aptHead:pHead('Aptek',m),aptBody:[...pr.rows].sort(srt).map(y=>pRow(D.apts[y.k].n,y,m,`data-pa="${y.k}"`,y.k===sel)).join(''),aptFoot:pRow('Total',tot,m,'',false,false).replace('<tr class="ck"','<tr style="font-weight:700"')+'',tot};
+  if(pr.pairs){const ps=sel>=0?pr.pairs.filter(x=>x.a===sel):pr.pairs;out.prodHead=pHead('Məhsul',m);out.prodBody=pqByApt(ps,z=>z.p).sort(m==='s'?((x,y)=>y.s-x.s):((x,y)=>pcOf(x)-pcOf(y))).map(y=>`<tr><td>${D.prods[y.k]}</td>${pCells(y,m)}</tr>`).join('')}
+  return out}
 function renderPq(R,a,b){
   const GD=pqCalc(R,a,b);if(!GD.length)return;pqg=Math.min(pqg,GD.length-1);
   $('#pqch').innerHTML=GD.map((x,i)=>`<button class="tab${i===pqg?' on':''}" data-pq="${i}"${i===pqg?'':' style="background:var(--card2)"'}>${x.g}</button>`).join('');
   $$('#pqch [data-pq]').forEach(bt=>bt.onclick=()=>{pqg=+bt.dataset.pq;pqa=-1;render()});
-  const cur=GD[pqg],T=pqByApt(cur.pairs,()=>0)[0]||{q:0,s:0,n:0,d:0,l:0,e:0,pm:0,sm:0,lm:0},Tp=pcOf(T),Tm=T.pm?T.sm/T.pm*100:0;
-  $('#pqk').innerHTML=[[cur.g+' planı',f1(T.q)+' qutu','var(--cy)'],['Satış',f1(T.s)+' qutu','var(--vio)'],['İcra %',Tp.toFixed(1)+'%',col(Tp)],['Qalan (çatışmayan)',f1(T.l)+' qutu','var(--am)'],['Artıq satış',f1(T.e)+' qutu','var(--gr)'],['Tam icra',T.d+' / '+T.n,'var(--gr)']].map(KPI).join('');
-  $('#pqk2').innerHTML=[['Plan məbləği',f1(T.pm)+' ₼','var(--cy)'],['Satış məbləği',f1(T.sm)+' ₼','var(--vio)'],['İcra % (məbləğ)',Tm.toFixed(1)+'%',col(Tm)],['Qalan məbləğ',f1(T.lm)+' ₼','var(--am)']].map(KPI).join('');
-  const ar=pqByApt(cur.pairs,z=>z.a).sort((x,y)=>pcOf(y)-pcOf(x));
-  $('#pqat').innerHTML=ar.map(x=>`<tr class="ck${x.k===pqa?' on':''}" data-pa="${x.k}"><td><b>${D.apts[x.k].n}</b></td><td>${pillOf(x)}</td><td>${f1(x.q)}</td><td>${f1(x.s)}</td><td>${f1(x.l)}</td><td>${f1(x.e)}</td><td>${f1(x.pm)}</td><td>${f1(x.sm)}</td><td>${f1(x.lm)}</td><td>${x.d}/${x.n}</td><td><button class="tab" style="background:var(--card2);padding:2px 8px" data-pm="${x.k}">Aptek ›</button></td></tr>`).join('')||'<tr><td colspan="11" style="text-align:center;color:var(--mut)">Plan tapılmadı</td></tr>';
-  $('#pqaf').innerHTML=`<tr><td>Total</td><td>${Tp.toFixed(1)}%</td><td>${f1(T.q)}</td><td>${f1(T.s)}</td><td>${f1(T.l)}</td><td>${f1(T.e)}</td><td>${f1(T.pm)}</td><td>${f1(T.sm)}</td><td>${f1(T.lm)}</td><td>${T.d}/${T.n}</td><td></td></tr>`;
+  const cur=GD[pqg],pr={mode:'q',pairs:cur.pairs,rows:pqByApt(cur.pairs,z=>z.a)},P=planParts(pr,pqa),T=P.tot,Tp=pcOf(T);
+  $('#pqk').innerHTML=[[cur.g+': hədəf',f1(T.q)+' qutu','var(--cy)'],['Satış',f1(T.s)+' qutu','var(--vio)'],['İcra olunan %',Tp.toFixed(1)+'%',col(Tp)],['Qalan %',(T.q?100-Tp:0).toFixed(1)+'%','var(--am)'],['Satış məbləği',f1(T.m)+' ₼','var(--gr)']].map(KPI).join('');
+  $('#pqah').innerHTML=P.aptHead;$('#pqat').innerHTML=P.aptBody||'<tr><td colspan="6" style="text-align:center;color:var(--mut)">Hədəf tapılmadı</td></tr>';$('#pqaf').innerHTML=P.aptFoot;
   $$('#pqat [data-pa]').forEach(tr=>tr.onclick=()=>{pqa=pqa===+tr.dataset.pa?-1:+tr.dataset.pa;render()});
-  $$('#pqat [data-pm]').forEach(bt=>bt.onclick=e=>{e.stopPropagation();openM(+bt.dataset.pm)});
-  const rows=pqa>=0?cur.pairs.filter(x=>x.a===pqa):cur.pairs,mp=pqByApt(rows,z=>z.p);
+  $('#pqpm').style.display=pqa>=0?'':'none';$('#pqpm').onclick=()=>openM(pqa);
   $('#pqpt').textContent=pqa>=0?D.apts[pqa].n+': məhsullar':'Bütün apteklər: məhsullar';
-  $('#pqph').textContent=(pqa>=0?'Bu aptekin hər məhsul üzrə planı və satışı. Başqa aptek üçün yuxarıda klik edin (təkrar klik: hamısı). ':'Aptek seçilməyib: məhsullar bütün apteklər üzrə toplanıb. Yuxarıda aptekə klik edin. ')+tfNote(a,b);
-  $('#pqpb').innerHTML=[...mp].sort((x,y)=>pcOf(x)-pcOf(y)).map(x=>`<tr><td>${D.prods[x.k]}</td><td>${pillOf(x)}</td><td>${f1(x.q)}</td><td>${f1(x.s)}</td><td>${f1(x.l)}</td><td>${f1(x.e)}</td><td>${f1(x.lm)}</td><td><div class="bar"><i style="width:${Math.min(pcOf(x),100)}%;background:${col(pcOf(x))}"></i></div></td></tr>`).join('');
-  const aps=[...new Set(cur.pairs.map(x=>x.a))].sort((x,y)=>x-y),pm=new Map(cur.pairs.map(x=>[x.p*1000+x.a,x]));
-  const prs=[...mp].sort((x,y)=>y.q-x.q).slice(0,80).map(x=>x.k);
+  $('#pqph').textContent=(pqa>=0?'Bu aptekin hər məhsul üzrə hədəfi və satışı. Başqa aptek üçün yuxarıda klik edin (təkrar klik: hamısı). ':'Aptek seçilməyib: məhsullar bütün apteklər üzrə toplanıb. Yuxarıda aptekə klik edin. ')+tfNote(a,b);
+  $('#pqph2').innerHTML=P.prodHead;$('#pqpb').innerHTML=P.prodBody;
+  const aps=[...new Set(cur.pairs.map(x=>x.a))].sort((x,y)=>x-y),pm=new Map(cur.pairs.map(x=>[x.p*1000+x.a,x])),mp=pqByApt(cur.pairs,z=>z.p).sort((x,y)=>y.q-x.q).slice(0,80);
   $('#pqmh').innerHTML='<tr><th style="cursor:default">Məhsul</th>'+aps.map(k=>`<th style="cursor:default" title="${D.apts[k].n}">${(D.apts[k].n.match(/(\d+)\s*$/)||[0,D.apts[k].n.slice(0,6)])[1]}</th>`).join('')+'</tr>';
-  $('#pqmb').innerHTML=prs.map(p=>`<tr><td>${D.prods[p]}</td>`+aps.map(k=>{const x=pm.get(p*1000+k);return x?`<td title="${f1(x.s)} / ${f1(x.q)}">${pillOf(x).replace(/\.\d%/,'%')}</td>`:'<td style="color:var(--mut)">–</td>'}).join('')+'</tr>').join('');
+  $('#pqmb').innerHTML=mp.map(y=>`<tr><td>${D.prods[y.k]}</td>`+aps.map(k=>{const x=pm.get(y.k*1000+k);return x?`<td title="${f1(x.s)} / ${f1(x.q)}">${pillOf(x).replace(/\.\d%/,'%')}</td>`:'<td style="color:var(--mut)">–</td>'}).join('')+'</tr>').join('');
 }
-function planRows(R,a,b,gname,only){ // qrup üçün aptek üzrə plan sətirləri (pq üstünlüklüdür, yoxdursa manatla Plan vərəqi)
-  const pq=pqCalc(R,a,b,only).find(x=>x.g===gname);
-  if(pq)return{mode:'q',rows:pqByApt(pq.pairs,z=>z.a)};
-  const gp=gplanData(R,a,b,only).find(x=>x.g===gname);
-  if(gp)return{mode:'m',rows:gp.rows.map(x=>({k:x.k,q:x.q,s:x.s,n:1,d:x.s>=x.q?1:0,l:0,e:0,pm:x.q,sm:x.s,lm:Math.max(x.q-x.s,0)}))};
-  return null}
-function planTable(pr,withApt){ // eyni cədvəl: qrup kartında və aptek pəncərəsində
-  const m=pr.mode==='q',cell=v=>m?f1(v):'–',pc=y=>m?pcOf(y):(y.pm?y.sm/y.pm*100:0),pill=y=>`<span class="pill" style="background:${col(pc(y))}22;color:${col(pc(y))}">${pc(y).toFixed(1)}%</span>`;
-  const qp=y=>m?(y.q?y.l/y.q*100:0):(y.pm?y.lm/y.pm*100:0),TT={'İcra %':'Satış / plan (ümumi)','Qalan (qutu)':'Hər məhsul üzrə çatışmayan qutuların cəmi. Bir məhsulun artıq satışı başqa məhsulun çatışmazlığını doldurmur.','Qalan ₼':'Çatışmayan qutular x orta qiymət','Qalan %':'Çatışmayanın planda payı','Tam icra':'Planı tam tamamlanmış məhsul sayı / ümumi məhsul sayı'};
-  return{head:'<tr>'+[withApt?'Aptek':'Qrup','İcra %','Plan (qutu)','Satış (qutu)','Qalan (qutu)','Plan ₼','Satış ₼','Qalan ₼','Qalan %','Tam icra'].map(x=>`<th style="cursor:default"${TT[x]?` title="${TT[x]}"`:''}>${x}</th>`).join('')+'</tr>',
-   row:(y,label,click)=>`<tr${click?` class="ck" onclick="${click}"`:''}><td><b>${label}</b></td><td>${pill(y)}</td><td>${cell(y.q)}</td><td>${cell(y.s)}</td><td>${cell(y.l)}</td><td>${f1(y.pm)}</td><td>${f1(y.sm)}</td><td>${f1(y.lm)}</td><td>${qp(y).toFixed(1)}%</td><td>${m?y.d+'/'+y.n:'–'}</td></tr>`,pc}}
-function renderGpCard(R,a,b,gi){ // "Məhsul qrupları" tabı: seçilmiş qrupun aptek üzrə plan icrası
-  const g=D.groups[gi],card=$('#gpcard'),pr=planRows(R,a,b,g);
-  if(!pr||!pr.rows.length){card.style.display='none';return}
-  card.style.display='';const t=planTable(pr,true),tot=pr.rows.reduce((o,y)=>{for(const k of['q','s','n','d','l','e','pm','sm','lm'])o[k]+=y[k];return o},{q:0,s:0,n:0,d:0,l:0,e:0,pm:0,sm:0,lm:0});
-  $('#gpt2').textContent=g+': plan icrası (aptek üzrə)';
-  $('#gpn').textContent=(pr.mode==='q'?'Plan qutu ilə verilib; məbləğ orta qiymətlə hesablanıb. ':'Plan manatla verilib. ')+tfNote(a,b)+' Aptekə klik edin: onun bütün qrup planları açılır.';
-  $('#gph2').innerHTML=t.head;
-  $('#gpb2').innerHTML=[...pr.rows].sort((x,y)=>t.pc(y)-t.pc(x)).map(y=>t.row(y,D.apts[y.k].n,`openM(${y.k})`)).join('');
-  $('#gpf2').innerHTML=t.row(tot,'Total',null).replace('<tr>','<tr style="font-weight:700">');
-  $('#gpgo').onclick=()=>{if(pr.mode==='q'){pqg=Object.keys(D.pq).indexOf(g);pqa=-1;show('pq')}else{gpsel=Math.max(0,gplanData(R,a,b).findIndex(x=>x.g===g));show('gpl')}};
-  $('#gpgo').textContent=pr.mode==='q'?'Məhsul səviyyəsində bax ›':'Ətraflı: qrup planları ›'}
+function renderGpCard(R,a,b,gi){ // "Məhsul qrupları" tabı: seçilmiş qrup, aptek üzrə Excel formasında; aptekə klik: məhsulları
+  const g=D.groups[gi],card=$('#gpcard'),dc=$('#gpd'),pr=planRows(R,a,b,g);
+  if(gdaG!==gi){gda=-1;gdaG=gi}
+  if(!pr||!pr.rows.length){card.style.display='none';dc.style.display='none';return}
+  card.style.display='';const P=planParts(pr,gda);
+  $('#gpt2').textContent=g+': aptek üzrə '+(pr.mode==='s'?'satış':'hədəf və icra');
+  $('#gpn').textContent=(pr.mode==='q'?'Hədəf qutu ilə verilib. ':pr.mode==='m'?'Hədəf manatla verilib. ':'Bu qrup üçün hədəf yazılmayıb, yalnız satış göstərilir (hədəf üçün Excel-ə Məhsul | Aptek | Hədəf cədvəli əlavə edin). ')+tfNote(a,b)+' Aptekə klik edin: onun məhsulları açılır.';
+  $('#gph2').innerHTML=P.aptHead;$('#gpb2').innerHTML=P.aptBody;$('#gpf2').innerHTML=P.aptFoot;
+  $$('#gpb2 [data-pa]').forEach(tr=>tr.onclick=()=>{const k=+tr.dataset.pa;if(pr.pairs){gda=gda===k?-1:k;render()}else openM(k)});
+  if(P.prodBody!=null&&gda>=0){dc.style.display='';$('#gpdm').onclick=()=>openM(gda);$('#gpdt').textContent=D.apts[gda].n+': '+g+' məhsulları';$('#gpdh').innerHTML=P.prodHead;$('#gpdb').innerHTML=P.prodBody}else dc.style.display='none';
+  $('#gpgo').style.display=pr.mode==='q'?'':'none';$('#gpgo').textContent='Məhsul planları tabı ›';
+  $('#gpgo').onclick=()=>{pqg=Math.max(0,Object.keys(D.pq).indexOf(g));pqa=-1;show('pq')}}
 function renderMgp(R,a,b){ // aptek pəncərəsi: bu aptekin bütün qruplar üzrə hədəfi, icrası, qalanı
-  const el=$('#m-gp'),names=[...new Set([...Object.keys(D.pq),...Object.keys(D.gplan)])].filter(g=>D.groups.indexOf(g)>=0),rows=[];
-  for(const g of names){const pr=planRows(R,a,b,g,mod);if(pr&&pr.rows[0])rows.push({g,pr})}
+  const el=$('#m-gp'),rows=[];
+  for(const g of D.groups){const pr=planRows(R,a,b,g,mod);if(pr&&pr.rows[0]&&(pr.mode!=='s'||pr.rows[0].s>0))rows.push({g,m:pr.mode,y:pr.rows[0]})}
   if(!rows.length){el.innerHTML='';return}
-  el.innerHTML=`<h3 class="font-bold text-sm mb-1">Qrup planları: hədəf, icra, qalan</h3><p class="text-xs mb-2" style="color:var(--mut)">${tfNote(a,b)}</p><div class="sx"><table><thead>${planTable(rows[0].pr,false).head}</thead><tbody>${rows.map(x=>planTable(x.pr,false).row(x.pr.rows[0],x.g,null)).join('')}</tbody></table></div>`}
+  const cell=(x)=>{const y=x.y,rq=y.q-y.s,rp=y.q?100-pcOf(y):0;
+    if(x.m==='q')return `<td>${f1(y.q)}</td><td>${f1(y.s)}</td><td>${f1(y.m)}</td><td>${pillOf(y)}</td><td>${neg(rp,rp.toFixed(1)+'%')}</td>`;
+    if(x.m==='m')return `<td>${f1(y.q)} ₼</td><td>–</td><td>${f1(y.s)}</td><td>${pillOf(y)}</td><td>${neg(rp,rp.toFixed(1)+'%')}</td>`;
+    return `<td>–</td><td>${f1(y.s)}</td><td>${f1(y.m)}</td><td>–</td><td>–</td>`};
+  el.innerHTML=`<h3 class="font-bold text-sm mb-1">Qrup üzrə hədəf, icra, qalan</h3><p class="text-xs mb-2" style="color:var(--mut)">${tfNote(a,b)}</p><div class="sx"><table><thead><tr>${['Qrup','Hədəf','Satış (qutu)','Məbləğ (₼)','İcra olunan %','Qalan %'].map(x=>`<th style="cursor:default"${PT[x]?` title="${PT[x]}"`:''}>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(x=>`<tr><td><b>${x.g}</b></td>${cell(x)}</tr>`).join('')}</tbody></table></div>`}
 function gplanData(R,a,b,only){ // qrup planı: hər aptek üçün hər qrupun aylıq planı (₼), seçilən günlərə mütənasib
   const tf=tgtFactor(a,b),ok=only!=null?(i=>i===only):(i=>(F.apt<0||i===F.apt)&&(F.ray===''||D.apts[i].r===F.ray));
   return Object.keys(D.gplan).filter(g=>D.groups.indexOf(g)>=0).map(g=>{
@@ -448,14 +458,14 @@ function render(){
   }
   if(tab==='apt'){
     $('#atn').textContent=tfNote(a,b);
-    const rows=ga.map(x=>{const t=tg(x.k);return{k:x.k,n:D.apts[x.k].n,r:D.apts[x.k].r,a:x.a,q:x.q,sh:S?x.a/S*100:0,t,p:t?x.a/t*100:0,l:t?Math.max(t-x.a,0):0,lp:t?Math.max(100-x.a/t*100,0):0}});
-    rows.sort((x,y)=>sortK==='n'?sortD*x.n.localeCompare(y.n,'az',{numeric:true}):sortD*(x[sortK]-y[sortK]));
+    const rows=ga.map(x=>{const t=tg(x.k);return{k:x.k,n:D.apts[x.k].n,a:x.a,t,p:t?x.a/t*100:0,l:t?t-x.a:0,lp:t?100-x.a/t*100:0}});
+    rows.sort((x,y)=>sortK==='n'?sortD*x.n.localeCompare(y.n,'az',{numeric:true}):sortD*((x[sortK]||0)-(y[sortK]||0)));
     const th=(k,l)=>`<th data-s="${k}">${l}${sortK===k?(sortD<0?' ▾':' ▴'):''}</th>`;
-    $('#ath').innerHTML='<tr>'+th('n','Aptek')+th('r','Rayon').replace('data-s="r"','style="cursor:default"')+(hasT?th('t','Hədəf (₼)'):'')+th('a','Dövriyyə (₼)')+(hasT?th('p','Tamamlanıb %')+th('l','Qalan (₼)')+th('lp','Qalan %'):'')+th('q','Ədəd')+th('sh','Pay %')+'<th style="cursor:default;min-width:120px">Gedişat</th></tr>';
-    $('#atb').innerHTML=rows.map(x=>`<tr class="ck" onclick="openM(${x.k})"><td><b>${x.n}</b></td><td style="text-align:right">${x.r}</td>${hasT?`<td>${x.t?f1(x.t):'–'}</td>`:''}<td>${f1(x.a)}</td>${hasT?`<td>${x.t?`<span class="pill" style="background:${col(x.p)}22;color:${col(x.p)}">${x.p.toFixed(2)}%</span>`:'–'}</td><td>${x.t?f1(x.l):'–'}</td><td>${x.t?x.lp.toFixed(2)+'%':'–'}</td>`:''}<td>${f0(x.q)}</td><td>${x.sh.toFixed(1)}%</td><td><div class="bar"><i style="width:${hasT&&x.t?Math.min(x.p,100):x.sh*2.5}%;background:${hasT&&x.t?col(x.p):'var(--vio)'}"></i></div></td></tr>`).join('');
-    const T=rows.reduce((s,x)=>s+x.t,0),Sx=rows.reduce((s,x)=>s+(x.t?x.a:0),0),Pt=T?Sx/T*100:0,Lt=T?Math.max(100-Pt,0):0;
-    $('#atf').innerHTML=`<tr><td>Total</td><td></td>${hasT?`<td>${f1(T)}</td>`:''}<td>${f1(S)}</td>${hasT?`<td>${T?Pt.toFixed(2)+'%':'–'}</td><td>${f1(Math.max(T-Sx,0))}</td><td>${T?Lt.toFixed(2)+'%':'–'}</td>`:''}<td>${f0(Q)}</td><td>100%</td><td></td></tr>`;
-    $('#atk').innerHTML=hasT&&T?[['Ümumi hədəf',f1(T)+' ₼','var(--cy)'],['Dövriyyə (tamamlanıb)',f1(Sx)+' ₼','var(--vio)'],['Tamamlanıb %',Pt.toFixed(1)+'%',col(Pt)],['Qalan məbləğ',f1(Math.max(T-Sx,0))+' ₼','var(--am)'],['Qalan %',Lt.toFixed(1)+'%','var(--am)']].map(KPI).join(''):(Object.keys(D.targets).length>0?'<div class="card p-4 col-span-full text-sm" style="color:var(--mut)">Hədəf yalnız bütün məhsullar seçiləndə göstərilir (məhsul filtri seçilib).</div>':'');
+    $('#ath').innerHTML='<tr>'+th('n','Aptek')+(hasT?th('t','Hədəf (₼)'):'')+th('a','Ümumi dövriyyə (₼)')+(hasT?th('p','İcra olunan %')+th('l','Qalan (₼)')+th('lp','Qalan %'):'')+'</tr>';
+    $('#atb').innerHTML=rows.map(x=>`<tr class="ck" onclick="openM(${x.k})"><td><b>${x.n}</b></td>${hasT?`<td>${x.t?f1(x.t):'–'}</td>`:''}<td>${f1(x.a)}</td>${hasT?`<td>${x.t?`<span class="pill" style="background:${col(x.p)}22;color:${col(x.p)}">${x.p.toFixed(2)}%</span>`:'–'}</td><td>${x.t?neg(x.l,f1(x.l)):'–'}</td><td>${x.t?neg(x.lp,x.lp.toFixed(2)+'%'):'–'}</td>`:''}</tr>`).join('');
+    const T=rows.reduce((s,x)=>s+x.t,0),Sx=rows.reduce((s,x)=>s+(x.t?x.a:0),0),Pt=T?Sx/T*100:0,Lt=T?100-Pt:0;
+    $('#atf').innerHTML=`<tr><td>Total</td>${hasT?`<td>${f1(T)}</td>`:''}<td>${f1(S)}</td>${hasT?`<td>${T?Pt.toFixed(2)+'%':'–'}</td><td>${f1(T-Sx)}</td><td>${T?Lt.toFixed(2)+'%':'–'}</td>`:''}</tr>`;
+    $('#atk').innerHTML=hasT&&T?[['Ümumi hədəf',f1(T)+' ₼','var(--cy)'],['Ümumi dövriyyə',f1(Sx)+' ₼','var(--vio)'],['İcra olunan %',Pt.toFixed(1)+'%',col(Pt)],['Qalan məbləğ',f1(T-Sx)+' ₼','var(--am)'],['Qalan %',Lt.toFixed(1)+'%','var(--am)']].map(KPI).join(''):(Object.keys(D.targets).length>0?'<div class="card p-4 col-span-full text-sm" style="color:var(--mut)">Hədəf yalnız bütün məhsullar seçiləndə göstərilir (məhsul filtri seçilib).</div>':'');
     $$('#ath th[data-s]').forEach(h=>h.onclick=()=>{const k=h.dataset.s;sortD=sortK===k?-sortD:-1;sortK=k;render()});
   }
   if(tab==='emp'){
@@ -666,12 +676,18 @@ async function getData(manual){
     catch(e){PW='';msg='Parol yanlışdır';try{localStorage.removeItem('zadpw')}catch(e2){}}
   }
 }
+const PAGE_V=13; // bu səhifənin versiyası (başlıqdakı etiketlə eyni olmalıdır)
+function showUpd(v){if($('#updbar'))return;const d=document.createElement('div');d.id='updbar';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99;background:#7c3aed;color:#fff;text-align:center;padding:8px;font-size:13px';d.innerHTML='Yeni səhifə versiyası (v'+v+') mövcuddur. <b style="cursor:pointer;text-decoration:underline" onclick="location.replace(location.pathname+\'?v='+v+'&t=\'+Date.now())">Yenilə</b> (və ya Ctrl+F5)';document.body.appendChild(d)}
 async function load(manual){
   try{
     const j=await getData(manual);if(!j)return;
     if(j.generated===gen&&!manual)return;
-    const first=!D;D=j;gen=j.generated;D.dn=D.dates.map(dn);D.quota=D.quota||{a:{},e:{}};D.gplan=D.gplan||{};D.pq=D.pq||{};D.groups=D.groups||[];D.bonus=D.bonus||[];D.gp=D.gp||[];D.stock=D.stock||{};if(D.qg==null)D.qg=-1;buildDims();
-    $('#gen').textContent='Son yenilənmə: '+j.generated+' · v10';
+    const first=!D;D=j;gen=j.generated;D.dn=D.dates.map(dn);D.quota=D.quota||{a:{},e:{}};D.gplan=D.gplan||{};D.pq=D.pq||{};D.groups=D.groups||[];D.bonus=D.bonus||[];D.gp=D.gp||[];D.stock=D.stock||{};if(D.qg==null)D.qg=-1;
+    if(D.pv&&D.pv>PAGE_V){let done=null;const k='zadrl'+D.pv;try{done=sessionStorage.getItem(k)}catch(e){} // data yeni səhifə versiyasını deyirsə: keşlənmiş köhnə səhifə özünü bir dəfə yeniləyir
+      if(!done){try{sessionStorage.setItem(k,'1')}catch(e){}location.replace(location.pathname+'?v='+D.pv+'&t='+Date.now());return}
+      showUpd(D.pv)}
+    buildDims();
+    $('#gen').textContent='Son yenilənmə: '+j.generated+' · v13';
     if(first)init();else{const last=D.dates[D.dates.length-1];$('#d1').max=$('#d2').max=last;render()}
     if(first)show('dash');
   }catch(e){$('#gen').textContent='Data yüklənmədi'}
